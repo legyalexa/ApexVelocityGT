@@ -1,0 +1,6 @@
+{
+  "name": "Apex Velocity GT",
+  "description": "High-fidelity 3D racing game with realistic physics, multiple track environments, dynamic weather, customizable garage, online multiplayer, leaderboards, and offline desktop bundle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

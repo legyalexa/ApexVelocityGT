@@ -1,0 +1,62 @@
+[
+  {
+    "id": "seed_1",
+    "driverName": "K. Takahashi",
+    "trackId": "alpine",
+    "weather": "clear",
+    "carName": "Stradale V10",
+    "performanceIndex": 742,
+    "bestLapMs": 41840,
+    "totalTimeMs": 127420,
+    "mode": "race",
+    "createdAt": "2026-11-20T14:22:00.000Z"
+  },
+  {
+    "id": "seed_2",
+    "driverName": "M. Leclerc",
+    "trackId": "alpine",
+    "weather": "rain",
+    "carName": "Cyclone RS",
+    "performanceIndex": 718,
+    "bestLapMs": 45120,
+    "totalTimeMs": 138910,
+    "mode": "timetrial",
+    "createdAt": "2026-11-21T09:15:00.000Z"
+  },
+  {
+    "id": "seed_3",
+    "driverName": "S. Lindqvist",
+    "trackId": "canyon",
+    "weather": "clear",
+    "carName": "Hyperion GT",
+    "performanceIndex": 786,
+    "bestLapMs": 43290,
+    "totalTimeMs": 132180,
+    "mode": "race",
+    "createdAt": "2026-11-22T17:45:00.000Z"
+  },
+  {
+    "id": "seed_4",
+    "driverName": "A. Rossi",
+    "trackId": "harbor",
+    "weather": "rain",
+    "carName": "Apex GT-R",
+    "performanceIndex": 694,
+    "bestLapMs": 40680,
+    "totalTimeMs": 124550,
+    "mode": "timetrial",
+    "createdAt": "2026-11-24T21:10:00.000Z"
+  },
+  {
+    "id": "seed_5",
+    "driverName": "E. Vance",
+    "trackId": "harbor",
+    "weather": "storm",
+    "carName": "Cyclone RS",
+    "performanceIndex": 734,
+    "bestLapMs": 43950,
+    "totalTimeMs": 134700,
+    "mode": "race",
+    "createdAt": "2026-11-25T19:05:00.000Z"
+  }
+]
